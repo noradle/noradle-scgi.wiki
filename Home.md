@@ -27,5 +27,6 @@ response 包含
 * feedback anti-refresh 功能，这个看 nginx 是否可以识别
 
 需要保留的，因为以下都是基本业务功能，而不是非功能性的特性
+* upload file
 * convert resultsets to JSON
 * consolidate
